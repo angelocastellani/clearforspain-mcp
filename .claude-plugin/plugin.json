@@ -1,0 +1,19 @@
+{
+  "name": "clearforspain",
+  "version": "1.0.0",
+  "description": "UK police certificate (ACRO) + apostille + Spanish sworn translation for visas: rules, price, order.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@clearforspain.com"
+  },
+  "homepage": "https://clearforspain.com/agents",
+  "privacyPolicyUrl": "https://clearforspain.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/clearforspain-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "clearforspain",
+    "uk-police-certificate-spain-visa"
+  ]
+}

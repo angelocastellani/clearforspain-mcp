@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clearforspain": {
+      "type": "http",
+      "url": "https://clearforspain.com/mcp?src=plugin"
+    }
+  }
+}
